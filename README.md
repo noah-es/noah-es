@@ -1,6 +1,6 @@
 # 💫 About Me
 
-PhD candidate in AI at the University of Granada (iPMLab), building **agentic systems and Cognitive Digital Twins** for the EU **IFMIF-DONES** fusion-energy project. Research focus: multi-agent orchestration for industrial environments, SML vs. LLM trade-offs for constrained deployments, and explainable decision-making over Petri-net models.
+PhD candidate in AI at the University of Granada (iPMLab), building **agentic systems and Cognitive Digital Twins** for the EU **IFMIF-DONES** fusion-energy project. Research focus: multi-agent orchestration for industrial environments, SLM vs. LLM trade-offs for constrained deployments, and explainable decision-making over Petri-net models.
 
 Physics (BSc, UGR) → Quantitative Finance & CS (MSc, UNIA) → industry: deep learning at **DLR**, demand forecasting at **PwC**, production agentic pipelines at **SIDN** (LangGraph, GCP). Published in **MDPI Technologies** (2026).
 
